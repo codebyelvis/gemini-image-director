@@ -1,11 +1,6 @@
 ---
 name: gemini-image-director
-description: >-
-  面向 Antigravity（agy）内置 Gemini / Nano Banana 图像模型的零外接 Key 作图纠偏与视觉验收工作流。
-  通过「载体分流 → 冻结 Visual Brief → Gemini 专属 Prompt 编译 → 增量 Delta 改图 → read_file 像素级自检（最多 2 轮自修）」
-  解决直接用 Gemini 作图反复返工、文字错乱、风格漂移与改局部崩全图的问题。
-  触发词：画图、生图、配图、改图、重绘、海报、封面图、头图、信息图、产品图、概念架构图、优化绘图提示词、Gemini 作图纠偏、Nano Banana。
-  不适用于纯代码数据可视化图表（应直接用 matplotlib/echarts）或无需视觉生成的普通图片描述问答。
+description: AGY 内置 Gemini/Nano Banana 零外接 Key 作图纠偏与像素级验收。触发词：画图、生图、配图、改图、海报、封面图、信息图、架构图、Nano Banana。不用于纯代码图表或普通图片问答。
 license: MIT
 metadata:
   author: elvis
